@@ -5,7 +5,7 @@ go 1.26.9
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
 	github.com/go-sql-driver/mysql v1.10.1
-	github.com/webnice/kit/v4 v4.7.9
+	github.com/webnice/kit/v5 v5.0.0
 )
 
 require (

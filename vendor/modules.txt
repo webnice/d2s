@@ -54,29 +54,28 @@ github.com/webnice/debug
 # github.com/webnice/dic v1.4.0
 ## explicit; go 1.22
 github.com/webnice/dic
-# github.com/webnice/kit/v4 v4.7.9
-## explicit; go 1.25.0
-github.com/webnice/kit/v4/module/ambry
-github.com/webnice/kit/v4/module/ans
-github.com/webnice/kit/v4/module/bus
-github.com/webnice/kit/v4/module/cfg
-github.com/webnice/kit/v4/module/cfg/cli
-github.com/webnice/kit/v4/module/cfg/cli/kong
-github.com/webnice/kit/v4/module/cfg/const
-github.com/webnice/kit/v4/module/cfg/cpy
-github.com/webnice/kit/v4/module/dye
-github.com/webnice/kit/v4/module/dye/colorful
-github.com/webnice/kit/v4/module/dye/isatty
-github.com/webnice/kit/v4/module/log
-github.com/webnice/kit/v4/module/log/level
-github.com/webnice/kit/v4/module/pdw
-github.com/webnice/kit/v4/module/rqvar
-github.com/webnice/kit/v4/module/server
-github.com/webnice/kit/v4/module/trace
-github.com/webnice/kit/v4/module/uuid
-github.com/webnice/kit/v4/module/wrwrap
-github.com/webnice/kit/v4/types
-github.com/webnice/kit/v4/types/server
+# github.com/webnice/kit/v5 v5.0.0
+## explicit; go 1.26.9
+github.com/webnice/kit/v5/module/ambry
+github.com/webnice/kit/v5/module/ans
+github.com/webnice/kit/v5/module/bus
+github.com/webnice/kit/v5/module/cfg
+github.com/webnice/kit/v5/module/cfg/cli
+github.com/webnice/kit/v5/module/cfg/const
+github.com/webnice/kit/v5/module/cfg/cpy
+github.com/webnice/kit/v5/module/dye
+github.com/webnice/kit/v5/module/dye/colorful
+github.com/webnice/kit/v5/module/dye/isatty
+github.com/webnice/kit/v5/module/log
+github.com/webnice/kit/v5/module/log/level
+github.com/webnice/kit/v5/module/pdw
+github.com/webnice/kit/v5/module/rqvar
+github.com/webnice/kit/v5/module/server
+github.com/webnice/kit/v5/module/trace
+github.com/webnice/kit/v5/module/uuid
+github.com/webnice/kit/v5/module/wrwrap
+github.com/webnice/kit/v5/types
+github.com/webnice/kit/v5/types/server
 # github.com/webnice/net v1.4.1
 ## explicit; go 1.26.9
 github.com/webnice/net

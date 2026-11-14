@@ -7,12 +7,13 @@ import (
 	"strings"
 
 	d2sTypes "github.com/webnice/d2s/v2/types"
-	kitModuleCfg "github.com/webnice/kit/v4/module/cfg"
-	kitTypes "github.com/webnice/kit/v4/types"
+
+	"github.com/webnice/kit/v5/module/cfg"
+	"github.com/webnice/kit/v5/types"
 )
 
 // Ссылка на менеджер логирования.
-func log() kitTypes.Logger { return kitModuleCfg.Get().Log() }
+func log() types.Logger { return cfg.Get().Log() }
 
 // Dialect Возвращает диалект SQL.
 func Dialect() Interface {
